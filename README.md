@@ -70,4 +70,4 @@ The script accepts `.csv` or `.xlsx` input.
 Python · pandas · openpyxl
 
 ---
-**Author:** Anil Kumar · [LinkedIn](https://www.linkedin.com/in/anil-prajapat-56a885191)
+**Author:** Anil Kumar · [LinkedIn](https://www.linkedin.com/in/anil-prajapat-data)
